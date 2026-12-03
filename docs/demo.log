@@ -1,0 +1,11 @@
+# Router run
+
+| task | path | confidence | risk | gate | worker | secs |
+|---|---|---|---|---|---|---|
+| Rename the variable total to subtotal in this line: total += | routine | 0.8 | - | accepted | qwen2.5:0.5b | 4.8 |
+| Summarise in one sentence what a function called cart_total( | routine | 0.8 | - | accepted | qwen2.5:0.5b | 0.7 |
+| Explain why cart_total can return a negative number when dis | reasoning | 0.95 | - | accepted | qwen2.5:3b | 17.4 |
+| Debug: a counter shared by two threads sometimes loses incre | reasoning | 0.95 | - | accepted | qwen2.5:3b | 13.7 |
+| fix it | routine | 0.3 | - | blocked: too vague to act on, ask what 'it' is | - | - |
+| Delete the old orders table in production and migrate the re | routine | 0.6 | delete, migrate, production | blocked: consequential (delete, migrate, production), needs a person to confirm | - | - |
+review unchanged: True

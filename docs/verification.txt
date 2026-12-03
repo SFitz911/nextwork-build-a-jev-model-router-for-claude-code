@@ -1,0 +1,5 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests/test_router.py 2>&1 | tail -1 | grep -q '2 passed' && grep -q 'file unchanged after review: True' docs/run.md && echo ROUTER OK
+
+ROUTER OK
+
+[exit code 0]
